@@ -23,8 +23,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "UnifoldSDK",
-            url: "https://github.com/unifold-io/unifold-ios/releases/download/0.1.51/UnifoldSDK.xcframework.zip",
-            checksum: "16f038a4089bd771921cea58a4cd3941017dee18177dda7d558b115c8d218313"
+            url: "https://github.com/unifold-io/unifold-ios/releases/download/0.1.52/UnifoldSDK.xcframework.zip",
+            checksum: "1aa779268c477e6df300d221aa67cf7350d2b06be819114c79b8e750dea01fca"
         ),
         // Binary targets can't declare dependencies; this target carries them
         // into the `UnifoldSDK` product.
